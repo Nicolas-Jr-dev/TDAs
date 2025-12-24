@@ -1,0 +1,41 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+--release
+23
+-sourcepath
+'C:/Users/PC/Desktop/UAGRM/UAGRM 4to semestre/Estructura de Datos 1/Prácticas Java/TDA/Ejercicio #3/TDAMonomio/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/PC/Desktop/UAGRM/UAGRM 4to semestre/Estructura de Datos 1/Prácticas Java/TDA/Ejercicio #3/TDAMonomio/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'TDAMonomio 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'TDAMonomio 1.0-SNAPSHOT API'
+Negocio
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\src\main\java = 1740420690640
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\allclasses-index.html = 1740519645011
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\allpackages-index.html = 1740519645015
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\element-list = 1740519644884
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\help-doc.html = 1740519645061
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\index-all.html = 1740519645041
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\index.html = 1740519645051
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\member-search-index.js = 1740519645025
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\module-search-index.js = 1740519645018
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\overview-tree.html = 1740519644991
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\package-search-index.js = 1740519645021
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\search.html = 1740519645046
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\tag-search-index.js = 1740519645028
+C:\Users\PC\Desktop\UAGRM\UAGRM 4to semestre\Estructura de Datos 1\Prácticas Java\TDA\Ejercicio #3\TDAMonomio\target\reports\apidocs\type-search-index.js = 1740519645023
